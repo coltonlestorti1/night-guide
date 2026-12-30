@@ -1,9 +1,9 @@
 {
   "The Grafton": {
     "placeId": "ChIJd3-uGZ1ZwokR2fCvxWdgWqY",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 460,
+    "userRatingCount": 473,
     "priceRange": "$20–30",
     "editorialSummary": "This laid-back Irish bar offers pub grub, pints & plenty of TVs for catching the game.",
     "phone": "(212) 228-8580",
@@ -13,7 +13,7 @@
     "hours": [
       {
         "day": 0,
-        "openHour": 11,
+        "openHour": 9,
         "openMinute": 0,
         "closeHour": 2,
         "closeMinute": 0,
@@ -29,7 +29,7 @@
       },
       {
         "day": 2,
-        "openHour": 13,
+        "openHour": 14,
         "openMinute": 0,
         "closeHour": 2,
         "closeMinute": 0,
@@ -37,7 +37,7 @@
       },
       {
         "day": 3,
-        "openHour": 13,
+        "openHour": 14,
         "openMinute": 0,
         "closeHour": 2,
         "closeMinute": 0,
@@ -61,7 +61,7 @@
       },
       {
         "day": 6,
-        "openHour": 11,
+        "openHour": 9,
         "openMinute": 0,
         "closeHour": 3,
         "closeMinute": 30,
@@ -115,9 +115,9 @@
   },
   "Standings": {
     "placeId": "ChIJLXPphJxZwokRNVmngCybEpQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.6,
-    "userRatingCount": 157,
+    "userRatingCount": 163,
     "priceRange": "$10–20",
     "editorialSummary": "Pennant-lined walls, TVs & craft beers keep sports fans in the rooting spirit at this tiny bar.",
     "phone": "(212) 420-0671",
@@ -186,10 +186,10 @@
   },
   "International Bar": {
     "placeId": "ChIJlUueGJ1ZwokRlBb3NEfYFF8",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.2,
-    "userRatingCount": 341,
-    "priceRange": "$1–30",
+    "userRatingCount": 366,
+    "priceRange": "$10–30",
     "editorialSummary": "Small, spare East barroom drawing locals who like their drinking with no pretensions.",
     "phone": "(212) 777-1643",
     "websiteUri": "http://www.internationalbarnyc.com/",
@@ -258,10 +258,10 @@
   },
   "Coyote Ugly Saloon": {
     "placeId": "ChIJ7buqpp1ZwokRk-t076OO99E",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4,
-    "userRatingCount": 835,
-    "priceRange": "$20–30",
+    "userRatingCount": 847,
+    "priceRange": "$10–30",
     "editorialSummary": "Outpost of a festive saloon chain with female bartenders, bartop dancing & body shots.",
     "phone": "(646) 360-3018",
     "websiteUri": "https://www.coyoteuglysaloon.com/newyork/",
@@ -379,9 +379,9 @@
   },
   "Niagara Bar": {
     "placeId": "ChIJq-A7UZ1ZwokRC9nHZurb4iQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 3.4,
-    "userRatingCount": 651,
+    "userRatingCount": 669,
     "priceRange": "$10–20",
     "editorialSummary": "This longtime watering hole on a busy Alphabet City corner features DJ-spun tunes & a photo booth.",
     "phone": "(212) 420-9517",
@@ -451,9 +451,9 @@
   },
   "Lucy's Bar": {
     "placeId": "ChIJ3WRZYp1ZwokRI0GzAf4kCIQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.2,
-    "userRatingCount": 289,
+    "userRatingCount": 292,
     "priceRange": "$20–30",
     "editorialSummary": "Easygoing hangout, famed for its eponymous owner, features pool, video games & a laid-back vibe.",
     "websiteUri": "https://www.lucysbarnyc.com/",
@@ -522,9 +522,9 @@
   },
   "Doc Holliday's": {
     "placeId": "ChIJwRcz2HdZwokR_I0BuB3PkFc",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.1,
-    "userRatingCount": 464,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4,
+    "userRatingCount": 474,
     "priceRange": "$10–50",
     "editorialSummary": "Texas roadhouse-style bar in the East Village with biker bartenders & country music on the jukebox.",
     "phone": "(212) 979-0312",
@@ -594,10 +594,10 @@
   },
   "The Library": {
     "placeId": "ChIJQwDts4NZwokR1G-QaglL6H0",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 708,
-    "priceRange": "$10–20",
+    "userRatingCount": 713,
+    "priceRange": "$20–30",
     "editorialSummary": "Longtime barroom with cheap drinks, crowd-pleasing jukebox & B movies projected on the walls.",
     "websiteUri": "https://thelibrary-ny.shop/",
     "googleMapsUri": "https://maps.google.com/?cid=9072583953152503764&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -665,9 +665,10 @@
   },
   "Death & Co": {
     "placeId": "ChIJKU1MNJ1ZwokRQ7eiWK511vI",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.5,
-    "userRatingCount": 2121,
+    "userRatingCount": 2173,
+    "priceRange": "$30–90",
     "editorialSummary": "Bartenders in bow ties & suspenders recall the speakeasy era at this dark, moody cocktail lounge.",
     "phone": "(212) 388-0882",
     "websiteUri": "http://www.deathandcompany.com/",
@@ -736,10 +737,10 @@
   },
   "The Summit Bar": {
     "placeId": "ChIJG4L6XndZwokR7CIyJVdM4CI",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.7,
-    "userRatingCount": 437,
-    "priceRange": "$1–60",
+    "userRatingCount": 442,
+    "priceRange": "$10–50",
     "editorialSummary": "Crystal chandeliers & wood/steel benches contribute to a sophisticated scene at this cocktail bar.",
     "phone": "(347) 465-7911",
     "websiteUri": "http://thesummitbarandcafe.com/",
@@ -850,10 +851,10 @@
   },
   "Alphabet City Beer Co": {
     "placeId": "ChIJWaWbwHlZwokRj1wHkvB84zE",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.6,
-    "userRatingCount": 598,
-    "priceRange": "$20–30",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.7,
+    "userRatingCount": 620,
+    "priceRange": "$10–20",
     "editorialSummary": "Cozy bar/beer store with tap selections, growler fills, a cheese & meat counter & bottles to go.",
     "phone": "(646) 422-7103",
     "websiteUri": "https://www.abcbeer.co/",
@@ -922,10 +923,10 @@
   },
   "KGB Bar": {
     "placeId": "ChIJMbtTs4RZwokRB3Bd_3yH7AA",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.3,
-    "userRatingCount": 645,
-    "priceRange": "$20–30",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.2,
+    "userRatingCount": 665,
+    "priceRange": "$10–20",
     "editorialSummary": "Readings & publication parties are regular events at this tiny Soviet-themed watering hole.",
     "phone": "(347) 441-4481",
     "websiteUri": "http://www.kgbbar.com/",
@@ -994,9 +995,9 @@
   },
   "McSorley's Old Ale House": {
     "placeId": "ChIJGdCSd5tZwokRfYvMyzO7qtE",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.7,
-    "userRatingCount": 8880,
+    "userRatingCount": 9107,
     "priceRange": "$10–20",
     "editorialSummary": "Old-time bar with Irish bartenders, 2 kinds of ale (light or dark) & sawdust on the floor.",
     "websiteUri": "http://mcsorleysoldalehouse.nyc/",
@@ -1064,9 +1065,9 @@
   },
   "Beauty Bar": {
     "placeId": "ChIJbU-JV55ZwokRRgid16uv0jA",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 816,
+    "userRatingCount": 824,
     "priceRange": "$10–20",
     "editorialSummary": "Nightclub chain featuring martinis, DJs & dancing in a retro-salon setting. Most offer manicures.",
     "phone": "(212) 539-1389",
@@ -1128,9 +1129,9 @@
   },
   "Please Don't Tell": {
     "placeId": "ChIJb67-ZZ1ZwokRRxBYr3GlFp0",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 2467,
+    "userRatingCount": 2535,
     "priceRange": "$20–60",
     "editorialSummary": "Patrons who enter through a phone booth in Crif Dogs next door sip novel cocktails in a dark space.",
     "websiteUri": "http://www.pdtnyc.com/",
@@ -1199,9 +1200,9 @@
   },
   "The Wayland": {
     "placeId": "ChIJZeSUWndZwokRwwxbW4B4nHM",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.6,
-    "userRatingCount": 895,
+    "userRatingCount": 904,
     "priceRange": "$20–30",
     "editorialSummary": "Cutting-edge cocktails are served in a no-frills setting at this laid-back barroom.",
     "phone": "(212) 777-7022",
@@ -1313,10 +1314,10 @@
   },
   "d.b.a.": {
     "placeId": "ChIJFTsuboNZwokRNAuw9taAIx4",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 754,
-    "priceRange": "$10–20",
+    "userRatingCount": 767,
+    "priceRange": "$20–30",
     "editorialSummary": "A smartly curated selection of beer, bourbon & beyond draws connoisseurs to this East Village bar.",
     "phone": "(646) 707-0599",
     "googleMapsUri": "https://maps.google.com/?cid=2171721106072800052&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -1426,10 +1427,10 @@
   },
   "Juke Bar": {
     "placeId": "ChIJD28DfJ5ZwokRpyv9AXrO6no",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.5,
-    "userRatingCount": 585,
-    "priceRange": "$20–30",
+    "userRatingCount": 590,
+    "priceRange": "$10–40",
     "editorialSummary": "Lively, Southern-flavored joint with signature cocktails, craft beers & a live band on Sundays.",
     "phone": "(212) 228-7464",
     "websiteUri": "http://eastvillage.jukebarnyc.com/",
@@ -1438,7 +1439,7 @@
     "hours": [
       {
         "day": 0,
-        "openHour": 16,
+        "openHour": 17,
         "openMinute": 0,
         "closeHour": 4,
         "closeMinute": 0,
@@ -1493,15 +1494,65 @@
         "closeDayOffset": 1
       }
     ],
+    "happyHour": [
+      {
+        "day": 0,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 1,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 3,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 4,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      }
+    ],
     "outdoorSeating": true,
     "reservable": false
   },
   "Holiday Cocktail Lounge": {
     "placeId": "ChIJB2KyA51ZwokRyWZr8ZgaeRA",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 658,
-    "priceRange": "$10–20",
+    "userRatingCount": 672,
+    "priceRange": "$10–60",
     "editorialSummary": "Once a classic dive, this completely redone space now has a swanky look, food & big-time drinks.",
     "phone": "(212) 777-9637",
     "websiteUri": "https://www.holidaycocktaillounge.bar/",
@@ -1627,9 +1678,9 @@
   },
   "Ten Degrees": {
     "placeId": "ChIJI1FMYZ1ZwokRhOThOdTMOgA",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 645,
+    "userRatingCount": 673,
     "priceRange": "$20–30",
     "editorialSummary": "Petite St. Marks Place wine bar offering a variety of vinos paired with small plates.",
     "phone": "(516) 400-4147",
@@ -1752,14 +1803,14 @@
         "closeDayOffset": 0
       }
     ],
-    "outdoorSeating": false,
-    "reservable": true
+    "outdoorSeating": true,
+    "reservable": false
   },
   "The Headless Widow": {
     "placeId": "ChIJA9irJVtZwokRxk_y6uNanoI",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.6,
-    "userRatingCount": 462,
+    "userRatingCount": 480,
     "priceRange": "$20–30",
     "editorialSummary": "Creative cocktails & craft beers pair with elevated bar bites like oysters at this stylish hangout.",
     "websiteUri": "https://www.headlesswidow.com/",
@@ -1870,11 +1921,11 @@
   },
   "Wonderland Bar": {
     "placeId": "ChIJsctiAgBZwokRRPidYZS6VzQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.7,
-    "userRatingCount": 421,
-    "priceRange": "$20–50",
-    "phone": "(212) 814-2943",
+    "userRatingCount": 469,
+    "priceRange": "$20–30",
+    "phone": "(332) 290-1985",
     "websiteUri": "http://wonderlandbarnyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=3771688359401748548&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
     "businessStatus": "OPERATIONAL",
@@ -1930,6 +1981,22 @@
     ],
     "happyHour": [
       {
+        "day": 0,
+        "openHour": 15,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 17,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
         "day": 3,
         "openHour": 17,
         "openMinute": 0,
@@ -1944,6 +2011,22 @@
         "closeHour": 19,
         "closeMinute": 0,
         "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 6,
+        "openHour": 15,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
       }
     ],
     "outdoorSeating": false,
@@ -1951,9 +2034,9 @@
   },
   "Bua": {
     "placeId": "ChIJ3XASaJ1ZwokR4zn6EyjizVM",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.3,
-    "userRatingCount": 684,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.4,
+    "userRatingCount": 704,
     "priceRange": "$10–40",
     "editorialSummary": "East Villagers down discounted cocktails on a lively patio during this pub's daytime happy hour.",
     "phone": "(212) 979-6276",
@@ -2065,10 +2148,10 @@
   },
   "Superbueno": {
     "placeId": "ChIJbXN71WhZwokRNTk55-ScVWY",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.2,
-    "userRatingCount": 757,
-    "priceRange": "$30–70",
+    "userRatingCount": 817,
+    "priceRange": "$20–70",
     "phone": "(347) 866-7739",
     "websiteUri": "http://www.superbuenonyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=7373972471834818869&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -2131,20 +2214,70 @@
         "closeDayOffset": 1
       }
     ],
+    "happyHour": [
+      {
+        "day": 1,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 3,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 4,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      }
+    ],
     "outdoorSeating": false,
     "reservable": true
   },
   "Sweet Linda": {
     "placeId": "ChIJTSEOrsNZwokR8vHwFFdZla8",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.8,
-    "userRatingCount": 345,
+    "userRatingCount": 453,
     "priceRange": "$20–50",
     "phone": "(929) 494-1794",
     "websiteUri": "https://sweetlindanyc.com/?utm_source=gbp&utm_medium=organic",
     "googleMapsUri": "https://maps.google.com/?cid=12652116958715638258&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
     "businessStatus": "OPERATIONAL",
     "hours": [
+      {
+        "day": 0,
+        "openHour": 13,
+        "openMinute": 0,
+        "closeHour": 22,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
       {
         "day": 2,
         "openHour": 17,
@@ -2179,21 +2312,21 @@
       },
       {
         "day": 6,
-        "openHour": 17,
+        "openHour": 13,
         "openMinute": 0,
         "closeHour": 2,
         "closeMinute": 0,
         "closeDayOffset": 1
       }
     ],
-    "outdoorSeating": false,
+    "outdoorSeating": true,
     "reservable": true
   },
   "Motel No Tell": {
     "placeId": "ChIJqTZuJztZwokREqOEPG7VOSM",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.6,
-    "userRatingCount": 422,
+    "userRatingCount": 566,
     "priceRange": "$20–60",
     "phone": "(646) 368-9775",
     "websiteUri": "https://www.motelnotellnyc.com/",
@@ -2312,9 +2445,9 @@
   },
   "Solas": {
     "placeId": "ChIJYTk0bpxZwokRHBO9UXg4SVA",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 3.9,
-    "userRatingCount": 1014,
+    "userRatingCount": 1035,
     "priceRange": "$10–20",
     "editorialSummary": "Busy bar on first floor with a dark, smaller lounge above, where a DJ keeps the dancing going.",
     "phone": "(212) 375-0297",
@@ -2434,9 +2567,9 @@
   },
   "Paradise Lost": {
     "placeId": "ChIJr_CugNxZwokRYRqcXtzJ8sQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 513,
+    "userRatingCount": 603,
     "priceRange": "$20–60",
     "websiteUri": "http://paradiselost.nyc/",
     "googleMapsUri": "https://maps.google.com/?cid=14191627324115130977&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -2504,9 +2637,9 @@
   },
   "Goodnight Sonny": {
     "placeId": "ChIJm8vZD51ZwokR-5pyz5U7Omg",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.1,
-    "userRatingCount": 661,
+    "userRatingCount": 680,
     "priceRange": "$20–60",
     "editorialSummary": "By the Wayland team, this tile-floored space offers a raw bar, sandwiches & seasonal cocktails.",
     "phone": "(646) 692-3254",
@@ -2617,9 +2750,9 @@
   },
   "Deluxx Fluxx": {
     "placeId": "ChIJe-lFm_VZwokRpZ2tEFhS6f4",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.7,
-    "userRatingCount": 309,
+    "userRatingCount": 419,
     "priceRange": "$20–30",
     "phone": "(917) 274-7913",
     "websiteUri": "https://www.deluxxfluxx.com/deluxx-fluxx-nyc",
@@ -2648,10 +2781,10 @@
   },
   "Lucky": {
     "placeId": "ChIJe74ZAXdZwokR3qXA9irhjio",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.4,
-    "userRatingCount": 324,
-    "priceRange": "$10–20",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.3,
+    "userRatingCount": 330,
+    "priceRange": "$10–40",
     "editorialSummary": "Small, easygoing bar & community event space featuring seasonal cocktails & a backyard beer garden.",
     "phone": "(212) 777-3111",
     "websiteUri": "http://www.luckyonb.com/",
@@ -2715,14 +2848,56 @@
         "closeDayOffset": 1
       }
     ],
+    "happyHour": [
+      {
+        "day": 1,
+        "openHour": 12,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 12,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 3,
+        "openHour": 12,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 4,
+        "openHour": 12,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 12,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      }
+    ],
     "outdoorSeating": true,
     "reservable": false
   },
   "Mona's": {
     "placeId": "ChIJjZDVonZZwokRoZPvylQfyFY",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.2,
-    "userRatingCount": 421,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.1,
+    "userRatingCount": 443,
     "priceRange": "$10–20",
     "editorialSummary": "Relaxed, brick-walled bar with a pool table, Skee-Ball & a juke box, plus frequent live music.",
     "websiteUri": "https://www.facebook.com/Monas-Bar-NYC-118839478171924/",
@@ -2791,9 +2966,9 @@
   },
   "The York": {
     "placeId": "ChIJx1AoOXVZwokRe1q0RHf5t6U",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.8,
-    "userRatingCount": 179,
+    "userRatingCount": 188,
     "priceRange": "$20–30",
     "phone": "(646) 998-4138",
     "websiteUri": "http://theyork.nyc/",
@@ -2857,13 +3032,55 @@
         "closeDayOffset": 1
       }
     ],
+    "happyHour": [
+      {
+        "day": 1,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 3,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 4,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 14,
+        "openMinute": 0,
+        "closeHour": 19,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      }
+    ],
     "outdoorSeating": true
   },
   "The Spotted Owl Tavern": {
     "placeId": "ChIJfdFXdnZZwokRw8KBMsqlO5U",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 286,
+    "userRatingCount": 296,
     "priceRange": "$10–20",
     "editorialSummary": "Convivial hangout with vintage decor offering eclectic bar fare, cocktails & beers on tap.",
     "phone": "(212) 388-9844",
@@ -2933,9 +3150,9 @@
   },
   "Accidental Bar": {
     "placeId": "ChIJUeg8neFZwokRjTD4oCwTPGk",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.9,
-    "userRatingCount": 161,
+    "userRatingCount": 163,
     "priceRange": "$20–30",
     "websiteUri": "https://www.accidentalbar.com/",
     "googleMapsUri": "https://maps.google.com/?cid=7582956954985181325&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -2979,9 +3196,9 @@
   },
   "Berlin": {
     "placeId": "ChIJiaPprINZwokR2C1kGvUYBfQ",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4,
-    "userRatingCount": 426,
+    "userRatingCount": 444,
     "priceRange": "$30–40",
     "editorialSummary": "Tiny, dimly-lit entertainment venue featuring DJs & live bands along with cocktails & beer.",
     "phone": "(212) 505-2466",
@@ -3051,10 +3268,10 @@
   },
   "Little Rebel": {
     "placeId": "ChIJ4erQS9dZwokRRAK6XSV74sg",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 327,
-    "priceRange": "$20–60",
+    "userRatingCount": 376,
+    "priceRange": "$10–60",
     "phone": "(646) 922-7325",
     "websiteUri": "http://www.littlerebelnyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=14475267552738673220&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3122,9 +3339,9 @@
   },
   "Romeos": {
     "placeId": "ChIJ5dKgkl1ZwokRVaLe0VlqPXg",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 216,
+    "userRatingCount": 231,
     "priceRange": "$20–50",
     "websiteUri": "https://romeosnyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=8664198192136364629&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3174,7 +3391,7 @@
         "day": 5,
         "openHour": 16,
         "openMinute": 0,
-        "closeHour": 4,
+        "closeHour": 2,
         "closeMinute": 0,
         "closeDayOffset": 1
       },
@@ -3182,7 +3399,7 @@
         "day": 6,
         "openHour": 14,
         "openMinute": 0,
-        "closeHour": 4,
+        "closeHour": 2,
         "closeMinute": 0,
         "closeDayOffset": 1
       }
@@ -3192,9 +3409,9 @@
   },
   "Club Cumming": {
     "placeId": "ChIJr1acrIJZwokRLpu9uKM6lIo",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 240,
+    "userRatingCount": 254,
     "priceRange": "$20–30",
     "editorialSummary": "Buzzy, celeb-owned bar with drag & cabaret shows, plus other diverse entertainment.",
     "phone": "(917) 819-2486",
@@ -3264,9 +3481,9 @@
   },
   "Big Bar": {
     "placeId": "ChIJo3_m5pxZwokRyDo458xlexg",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 229,
+    "userRatingCount": 236,
     "priceRange": "$10–20",
     "editorialSummary": "Intimate bar & gathering place featuring a red lighting scheme & a relaxed atmosphere.",
     "googleMapsUri": "https://maps.google.com/?cid=1764115609772636872&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3334,10 +3551,11 @@
   },
   "Two Perrys": {
     "placeId": "ChIJA5VYvHZZwokR3PrQCTgoJ8g",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.9,
-    "userRatingCount": 109,
+    "userRatingCount": 113,
     "priceRange": "$20–30",
+    "websiteUri": "http://paa.ge/twoperrys",
     "googleMapsUri": "https://maps.google.com/?cid=14422540552825273052&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
     "businessStatus": "OPERATIONAL",
     "hours": [
@@ -3404,10 +3622,10 @@
   },
   "Wiggle Room": {
     "placeId": "ChIJd5X6lqdZwokRmTT4LVSpAl4",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 3.4,
-    "userRatingCount": 286,
-    "priceRange": "$20–30",
+    "userRatingCount": 317,
+    "priceRange": "$10–50",
     "editorialSummary": "Beer, wine & inventive cocktails fixed up in a buzzy bar with live DJs & an edgy vibe.",
     "websiteUri": "http://wiggleroom.bar/",
     "googleMapsUri": "https://maps.google.com/?cid=6774162968532235417&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3434,9 +3652,9 @@
   },
   "96 Tears": {
     "placeId": "ChIJpStBHXZZwokRP6qe0Iyqtsk",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.5,
-    "userRatingCount": 50,
+    "userRatingCount": 53,
     "phone": "(212) 614-9798",
     "websiteUri": "http://96tearsnyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=14534992369157057087&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3504,9 +3722,9 @@
   },
   "Double Down Saloon": {
     "placeId": "ChIJRZhgTIJZwokR5ZRVoHE3tlw",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.3,
-    "userRatingCount": 631,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.2,
+    "userRatingCount": 662,
     "priceRange": "$10–20",
     "editorialSummary": "NYC offshoot of a longtime Las Vegas punk bar, best known for its bacon martinis.",
     "phone": "(212) 982-0543",
@@ -3576,9 +3794,9 @@
   },
   "Lovers of Today": {
     "placeId": "ChIJ7QfWz5VZwokRMwX7VtNhwvw",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 3.8,
-    "userRatingCount": 249,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 3.7,
+    "userRatingCount": 263,
     "priceRange": "$20–30",
     "websiteUri": "http://loversoftodaynyc.com/",
     "googleMapsUri": "https://maps.google.com/?cid=18213227403364992307&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3645,9 +3863,9 @@
   },
   "Banshee": {
     "placeId": "ChIJMRtpqp1ZwokRewsdGXAeOOI",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 5,
-    "userRatingCount": 60,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.7,
+    "userRatingCount": 83,
     "priceRange": "$10–50",
     "phone": "(917) 262-0022",
     "websiteUri": "https://www.banshee-nyc.com/",
@@ -3715,9 +3933,9 @@
   },
   "Sake Bar Decibel": {
     "placeId": "ChIJ-3ZSb5xZwokRDb2PQKNwwbU",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.4,
-    "userRatingCount": 1236,
+    "userRatingCount": 1250,
     "priceRange": "$20–30",
     "editorialSummary": "Underground sake bar offering a large list of varietals along with Japanese snacks.",
     "websiteUri": "http://www.sakebardecibel.com/",
@@ -3766,13 +3984,13 @@
       }
     ],
     "outdoorSeating": false,
-    "reservable": true
+    "reservable": false
   },
   "Barcade": {
     "placeId": "ChIJuYldg5tZwokRsqgWxKnQQTk",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 1902,
+    "userRatingCount": 1917,
     "priceRange": "$10–20",
     "editorialSummary": "A spin-off of a Williamsburg bar, this hang has vintage video games (Pac-Man, Donkey Kong) & beer.",
     "phone": "(212) 388-0522",
@@ -3884,9 +4102,9 @@
   },
   "Blue & Gold Tavern": {
     "placeId": "ChIJdY_U5pxZwokR0A9LyTQzOz8",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 387,
+    "userRatingCount": 391,
     "priceRange": "$10–20",
     "editorialSummary": "Veteran East Village watering hole offering cheap drinks & pool in a bare-bones atmosphere.",
     "googleMapsUri": "https://maps.google.com/?cid=4556291749823844304&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3954,9 +4172,9 @@
   },
   "Downtown Social": {
     "placeId": "ChIJf0AsgTxZwokRiE7wZTUENp0",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
-    "rating": 4.2,
-    "userRatingCount": 165,
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
+    "rating": 4.3,
+    "userRatingCount": 188,
     "priceRange": "$20–30",
     "phone": "(212) 228-8020",
     "websiteUri": "https://www.downtownsocialnyc.com/",
@@ -4025,10 +4243,10 @@
   },
   "Otto's Shrunken Head": {
     "placeId": "ChIJR4DCmHZZwokRabhwmFJnhnE",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.5,
-    "userRatingCount": 919,
-    "priceRange": "$10–50",
+    "userRatingCount": 934,
+    "priceRange": "$10–40",
     "editorialSummary": "Rock bands, a Polynesian-esque setting & cocktails enliven this offbeat tiki bar.",
     "phone": "(212) 228-2240",
     "websiteUri": "http://www.ottosshrunkenhead.com/",
@@ -4087,9 +4305,9 @@
   },
   "Phebe's Tavern": {
     "placeId": "ChIJK3tvLJtZwokReGHk-DS62eY",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.3,
-    "userRatingCount": 1554,
+    "userRatingCount": 1576,
     "priceRange": "$20–30",
     "editorialSummary": "Casual hang with a wide menu of American comfort food & happy-hour specials in a spacious setting.",
     "phone": "(212) 358-1902",
@@ -4154,13 +4372,55 @@
         "closeDayOffset": 1
       }
     ],
+    "happyHour": [
+      {
+        "day": 1,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 2,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 3,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 4,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      },
+      {
+        "day": 5,
+        "openHour": 16,
+        "openMinute": 0,
+        "closeHour": 20,
+        "closeMinute": 0,
+        "closeDayOffset": 0
+      }
+    ],
     "reservable": true
   },
   "Joyface": {
     "placeId": "ChIJyVOaMJtZwokRdMND4_f_L-U",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 3.2,
-    "userRatingCount": 465,
+    "userRatingCount": 494,
     "priceRange": "$20–30",
     "editorialSummary": "Subdued 1970s-style bar with plush couches, a disco ball & waterbed, serving innovative cocktails.",
     "websiteUri": "http://joyface.nyc/",
@@ -4221,12 +4481,12 @@
   },
   "St. Dymphna's": {
     "placeId": "ChIJ5XAAap1ZwokRk-eUiFS2OaY",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4,
-    "userRatingCount": 286,
+    "userRatingCount": 293,
     "priceRange": "$20–30",
     "editorialSummary": "Irish watering hole dispensing pints & classic pub grub in a snug, patio-equipped setting.",
-    "phone": "(646) 776-4865",
+    "phone": "(929) 702-1754",
     "websiteUri": "https://www.stdymphnas.com/",
     "googleMapsUri": "https://maps.google.com/?cid=11977805158153512851&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
     "businessStatus": "OPERATIONAL",
@@ -4235,23 +4495,7 @@
         "day": 0,
         "openHour": 12,
         "openMinute": 0,
-        "closeHour": 2,
-        "closeMinute": 0,
-        "closeDayOffset": 1
-      },
-      {
-        "day": 2,
-        "openHour": 16,
-        "openMinute": 0,
-        "closeHour": 2,
-        "closeMinute": 0,
-        "closeDayOffset": 1
-      },
-      {
-        "day": 3,
-        "openHour": 16,
-        "openMinute": 0,
-        "closeHour": 2,
+        "closeHour": 0,
         "closeMinute": 0,
         "closeDayOffset": 1
       },
@@ -4259,7 +4503,7 @@
         "day": 4,
         "openHour": 16,
         "openMinute": 0,
-        "closeHour": 4,
+        "closeHour": 2,
         "closeMinute": 0,
         "closeDayOffset": 1
       },
@@ -4285,9 +4529,9 @@
   },
   "Nublu 151": {
     "placeId": "ChIJ5UXURXdZwokR4sn8rm7f9Q4",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 4.5,
-    "userRatingCount": 403,
+    "userRatingCount": 415,
     "editorialSummary": "Cool, compact live-music venue with a unique center-of-the-room stage & its own record label.",
     "websiteUri": "http://nublu.net/",
     "googleMapsUri": "https://maps.google.com/?cid=1078013352300300770&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -4353,10 +4597,10 @@
   },
   "The Ready Rooftop": {
     "placeId": "ChIJ-1HxQCdZwokRLHj8Dl1rVOo",
-    "fetchedAt": "2026-08-10T03:27:20.497Z",
+    "fetchedAt": "2026-12-30T05:22:38.735Z",
     "rating": 3.7,
-    "userRatingCount": 597,
-    "priceRange": "$20–30",
+    "userRatingCount": 631,
+    "priceRange": "$10–70",
     "editorialSummary": "Tacos, cocktails & canned wine are served in this lively venue on the Moxy Hotel rooftop.",
     "phone": "(646) 908-2125",
     "websiteUri": "https://moxyeastvillage.com/the-ready-rooftop-bar/",
@@ -4422,14 +4666,6 @@
     ],
     "happyHour": [
       {
-        "day": 0,
-        "openHour": 12,
-        "openMinute": 0,
-        "closeHour": 15,
-        "closeMinute": 0,
-        "closeDayOffset": 0
-      },
-      {
         "day": 1,
         "openHour": 16,
         "openMinute": 0,
@@ -4466,14 +4702,6 @@
         "openHour": 16,
         "openMinute": 0,
         "closeHour": 19,
-        "closeMinute": 0,
-        "closeDayOffset": 0
-      },
-      {
-        "day": 6,
-        "openHour": 12,
-        "openMinute": 0,
-        "closeHour": 15,
         "closeMinute": 0,
         "closeDayOffset": 0
       }
